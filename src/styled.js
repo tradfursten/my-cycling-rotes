@@ -11,6 +11,9 @@ export const globalStyles = css`
     min-height: 100vh;
     padding: 50px;
     background: linear-gradient(to bottom, #DDE5EC 0% , #70A5C9 100% );
+    @media (max-width: 450px) {
+      padding: 0;
+    }
   }
 `;
 

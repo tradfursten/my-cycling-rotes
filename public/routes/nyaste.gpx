@@ -1,0 +1,850 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd" creator="StravaGPX" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd http://www.garmin.com/xmlschemas/GpxExtensions/v3 http://www.garmin.com/xmlschemas/GpxExtensionsv3.xsd http://www.garmin.com/xmlschemas/TrackPointExtension/v1 http://www.garmin.com/xmlschemas/TrackPointExtensionv1.xsd http://www.garmin.com/xmlschemas/PowerExtension/v1 http://www.garmin.com/xmlschemas/PowerExtensionv1.xsd http://www.topografix.com/GPX/gpx_style/0/2 http://www.topografix.com/GPX/gpx_style/0/2/gpx_style.xsd" xmlns:gpxtpx="http://www.garmin.com/xmlschemas/TrackPointExtension/v1" xmlns:gpxx="http://www.garmin.com/xmlschemas/GpxExtensions/v3" xmlns:gpxpx="http://www.garmin.com/xmlschemas/PowerExtension/v1" xmlns:gpx_style="http://www.topografix.com/GPX/gpx_style/0/2">
+  <metadata>
+    <name>Evening_Mountain_Bike_Ride</name>
+    <author>
+      <name>gpx.studio</name>
+      <link href="https://gpx.studio"/>
+    </author>
+  </metadata>
+  <trk>
+    <name>Evening Mountain Bike Ride</name>
+    <type>cycling</type>
+    <trkseg>
+      <trkpt lat="63.906202" lon="20.523157">
+        <ele>60</ele>
+      </trkpt>
+      <trkpt lat="63.906144" lon="20.523056">
+        <ele>60.6</ele>
+      </trkpt>
+      <trkpt lat="63.906087" lon="20.523025">
+        <ele>60.8</ele>
+      </trkpt>
+      <trkpt lat="63.906054" lon="20.523014">
+        <ele>60.6</ele>
+      </trkpt>
+      <trkpt lat="63.905994" lon="20.523002">
+        <ele>60.4</ele>
+      </trkpt>
+      <trkpt lat="63.905947" lon="20.523014">
+        <ele>60.2</ele>
+      </trkpt>
+      <trkpt lat="63.905914" lon="20.522962">
+        <ele>60.2</ele>
+      </trkpt>
+      <trkpt lat="63.90589" lon="20.522891">
+        <ele>60.2</ele>
+      </trkpt>
+      <trkpt lat="63.905816" lon="20.522696">
+        <ele>60.4</ele>
+      </trkpt>
+      <trkpt lat="63.905747" lon="20.522612">
+        <ele>61</ele>
+      </trkpt>
+      <trkpt lat="63.905731" lon="20.522618">
+        <ele>61</ele>
+      </trkpt>
+      <trkpt lat="63.90569" lon="20.5227">
+        <ele>61</ele>
+      </trkpt>
+      <trkpt lat="63.90564" lon="20.522722">
+        <ele>60.8</ele>
+      </trkpt>
+      <trkpt lat="63.905547" lon="20.522619">
+        <ele>60.8</ele>
+      </trkpt>
+      <trkpt lat="63.905424" lon="20.522438">
+        <ele>60.6</ele>
+      </trkpt>
+      <trkpt lat="63.905331" lon="20.522303">
+        <ele>60.6</ele>
+      </trkpt>
+      <trkpt lat="63.905326" lon="20.522274">
+        <ele>60.6</ele>
+      </trkpt>
+      <trkpt lat="63.9053" lon="20.522209">
+        <ele>60.8</ele>
+      </trkpt>
+      <trkpt lat="63.905274" lon="20.522185">
+        <ele>61</ele>
+      </trkpt>
+      <trkpt lat="63.905235" lon="20.522154">
+        <ele>61.6</ele>
+      </trkpt>
+      <trkpt lat="63.905186" lon="20.52214">
+        <ele>61.6</ele>
+      </trkpt>
+      <trkpt lat="63.905121" lon="20.522116">
+        <ele>61.8</ele>
+      </trkpt>
+      <trkpt lat="63.905115" lon="20.522092">
+        <ele>61.4</ele>
+      </trkpt>
+      <trkpt lat="63.905133" lon="20.521848">
+        <ele>61.2</ele>
+      </trkpt>
+      <trkpt lat="63.90514" lon="20.521777">
+        <ele>60.8</ele>
+      </trkpt>
+      <trkpt lat="63.905177" lon="20.521572">
+        <ele>59.6</ele>
+      </trkpt>
+      <trkpt lat="63.905204" lon="20.521528">
+        <ele>59.4</ele>
+      </trkpt>
+      <trkpt lat="63.905333" lon="20.521555">
+        <ele>58.8</ele>
+      </trkpt>
+      <trkpt lat="63.905449" lon="20.521585">
+        <ele>59</ele>
+      </trkpt>
+      <trkpt lat="63.905512" lon="20.521594">
+        <ele>58.4</ele>
+      </trkpt>
+      <trkpt lat="63.905539" lon="20.521592">
+        <ele>58.2</ele>
+      </trkpt>
+      <trkpt lat="63.905582" lon="20.521722">
+        <ele>58.4</ele>
+      </trkpt>
+      <trkpt lat="63.905649" lon="20.521811">
+        <ele>58.6</ele>
+      </trkpt>
+      <trkpt lat="63.905794" lon="20.522012">
+        <ele>58.8</ele>
+      </trkpt>
+      <trkpt lat="63.9058" lon="20.522239">
+        <ele>59.2</ele>
+      </trkpt>
+      <trkpt lat="63.905824" lon="20.522317">
+        <ele>59.6</ele>
+      </trkpt>
+      <trkpt lat="63.905836" lon="20.522344">
+        <ele>59.6</ele>
+      </trkpt>
+      <trkpt lat="63.905868" lon="20.522379">
+        <ele>59.6</ele>
+      </trkpt>
+      <trkpt lat="63.905899" lon="20.522423">
+        <ele>59.6</ele>
+      </trkpt>
+      <trkpt lat="63.905958" lon="20.52252">
+        <ele>59.6</ele>
+      </trkpt>
+      <trkpt lat="63.90603" lon="20.522708">
+        <ele>60.2</ele>
+      </trkpt>
+      <trkpt lat="63.906053" lon="20.522728">
+        <ele>60.4</ele>
+      </trkpt>
+      <trkpt lat="63.906082" lon="20.522741">
+        <ele>60.6</ele>
+      </trkpt>
+      <trkpt lat="63.906228" lon="20.52272">
+        <ele>60.6</ele>
+      </trkpt>
+      <trkpt lat="63.906335" lon="20.52265">
+        <ele>60</ele>
+      </trkpt>
+      <trkpt lat="63.906388" lon="20.522576">
+        <ele>59.4</ele>
+      </trkpt>
+      <trkpt lat="63.906483" lon="20.52246">
+        <ele>58.4</ele>
+      </trkpt>
+      <trkpt lat="63.906602" lon="20.522366">
+        <ele>56.6</ele>
+      </trkpt>
+      <trkpt lat="63.906623" lon="20.522341">
+        <ele>55.8</ele>
+      </trkpt>
+      <trkpt lat="63.906632" lon="20.522117">
+        <ele>55.4</ele>
+      </trkpt>
+      <trkpt lat="63.906618" lon="20.522052">
+        <ele>55.2</ele>
+      </trkpt>
+      <trkpt lat="63.906598" lon="20.522012">
+        <ele>54</ele>
+      </trkpt>
+      <trkpt lat="63.906572" lon="20.521981">
+        <ele>53.4</ele>
+      </trkpt>
+      <trkpt lat="63.906519" lon="20.521938">
+        <ele>52.8</ele>
+      </trkpt>
+      <trkpt lat="63.906461" lon="20.521946">
+        <ele>53.2</ele>
+      </trkpt>
+      <trkpt lat="63.906431" lon="20.521969">
+        <ele>54</ele>
+      </trkpt>
+      <trkpt lat="63.906404" lon="20.521973">
+        <ele>54.6</ele>
+      </trkpt>
+      <trkpt lat="63.906395" lon="20.521981">
+        <ele>55.2</ele>
+      </trkpt>
+      <trkpt lat="63.906382" lon="20.521978">
+        <ele>55.6</ele>
+      </trkpt>
+      <trkpt lat="63.906346" lon="20.521951">
+        <ele>56.2</ele>
+      </trkpt>
+      <trkpt lat="63.906252" lon="20.521888">
+        <ele>56.8</ele>
+      </trkpt>
+      <trkpt lat="63.90612" lon="20.52183">
+        <ele>57.6</ele>
+      </trkpt>
+      <trkpt lat="63.906098" lon="20.52183">
+        <ele>57.8</ele>
+      </trkpt>
+      <trkpt lat="63.906005" lon="20.521795">
+        <ele>58.6</ele>
+      </trkpt>
+      <trkpt lat="63.905944" lon="20.521748">
+        <ele>58.8</ele>
+      </trkpt>
+      <trkpt lat="63.905861" lon="20.521615">
+        <ele>59</ele>
+      </trkpt>
+      <trkpt lat="63.905719" lon="20.521509">
+        <ele>58.8</ele>
+      </trkpt>
+      <trkpt lat="63.905655" lon="20.521448">
+        <ele>59</ele>
+      </trkpt>
+      <trkpt lat="63.905625" lon="20.521364">
+        <ele>58.8</ele>
+      </trkpt>
+      <trkpt lat="63.905592" lon="20.521329">
+        <ele>58.8</ele>
+      </trkpt>
+      <trkpt lat="63.905523" lon="20.52129">
+        <ele>59</ele>
+      </trkpt>
+      <trkpt lat="63.905403" lon="20.521303">
+        <ele>59.6</ele>
+      </trkpt>
+      <trkpt lat="63.90539" lon="20.521282">
+        <ele>60</ele>
+      </trkpt>
+      <trkpt lat="63.905342" lon="20.521176">
+        <ele>60.2</ele>
+      </trkpt>
+      <trkpt lat="63.905321" lon="20.521165">
+        <ele>60.2</ele>
+      </trkpt>
+      <trkpt lat="63.905245" lon="20.521187">
+        <ele>60.2</ele>
+      </trkpt>
+      <trkpt lat="63.905231" lon="20.521157">
+        <ele>60.2</ele>
+      </trkpt>
+      <trkpt lat="63.905197" lon="20.521082">
+        <ele>60.2</ele>
+      </trkpt>
+      <trkpt lat="63.905136" lon="20.521025">
+        <ele>59.6</ele>
+      </trkpt>
+      <trkpt lat="63.905031" lon="20.520999">
+        <ele>60.2</ele>
+      </trkpt>
+      <trkpt lat="63.904987" lon="20.52102">
+        <ele>60.8</ele>
+      </trkpt>
+      <trkpt lat="63.90492" lon="20.521071">
+        <ele>61.2</ele>
+      </trkpt>
+      <trkpt lat="63.904789" lon="20.521185">
+        <ele>60.6</ele>
+      </trkpt>
+      <trkpt lat="63.904768" lon="20.521169">
+        <ele>60.4</ele>
+      </trkpt>
+      <trkpt lat="63.904717" lon="20.520993">
+        <ele>59.8</ele>
+      </trkpt>
+      <trkpt lat="63.904692" lon="20.520924">
+        <ele>59.6</ele>
+      </trkpt>
+      <trkpt lat="63.904642" lon="20.520852">
+        <ele>58.4</ele>
+      </trkpt>
+      <trkpt lat="63.904588" lon="20.520794">
+        <ele>58</ele>
+      </trkpt>
+      <trkpt lat="63.904505" lon="20.520724">
+        <ele>57.6</ele>
+      </trkpt>
+      <trkpt lat="63.904487" lon="20.520691">
+        <ele>57.6</ele>
+      </trkpt>
+      <trkpt lat="63.904441" lon="20.520632">
+        <ele>57.6</ele>
+      </trkpt>
+      <trkpt lat="63.904378" lon="20.520612">
+        <ele>57.6</ele>
+      </trkpt>
+      <trkpt lat="63.904286" lon="20.52054">
+        <ele>57.4</ele>
+      </trkpt>
+      <trkpt lat="63.904218" lon="20.520497">
+        <ele>57.4</ele>
+      </trkpt>
+      <trkpt lat="63.904196" lon="20.520472">
+        <ele>57.2</ele>
+      </trkpt>
+      <trkpt lat="63.904187" lon="20.520445">
+        <ele>57.4</ele>
+      </trkpt>
+      <trkpt lat="63.904158" lon="20.520394">
+        <ele>57.6</ele>
+      </trkpt>
+      <trkpt lat="63.904153" lon="20.520383">
+        <ele>57.6</ele>
+      </trkpt>
+      <trkpt lat="63.904148" lon="20.520367">
+        <ele>57.4</ele>
+      </trkpt>
+      <trkpt lat="63.904124" lon="20.520322">
+        <ele>57.2</ele>
+      </trkpt>
+      <trkpt lat="63.904108" lon="20.52032">
+        <ele>57.2</ele>
+      </trkpt>
+      <trkpt lat="63.904012" lon="20.520372">
+        <ele>56.6</ele>
+      </trkpt>
+      <trkpt lat="63.903954" lon="20.520464">
+        <ele>57</ele>
+      </trkpt>
+      <trkpt lat="63.903948" lon="20.520476">
+        <ele>57</ele>
+      </trkpt>
+      <trkpt lat="63.903916" lon="20.520491">
+        <ele>56.6</ele>
+      </trkpt>
+      <trkpt lat="63.903905" lon="20.52049">
+        <ele>56.6</ele>
+      </trkpt>
+      <trkpt lat="63.903851" lon="20.520452">
+        <ele>56.2</ele>
+      </trkpt>
+      <trkpt lat="63.903737" lon="20.520376">
+        <ele>56.2</ele>
+      </trkpt>
+      <trkpt lat="63.903657" lon="20.520472">
+        <ele>56.8</ele>
+      </trkpt>
+      <trkpt lat="63.903746" lon="20.520988">
+        <ele>40</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903736" lon="20.520997">
+        <ele>40</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903675" lon="20.52111">
+        <ele>40</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903581" lon="20.521255">
+        <ele>39.75</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903411" lon="20.521405">
+        <ele>39.75</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903342" lon="20.521517">
+        <ele>39.75</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903238" lon="20.521764">
+        <ele>39.75</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903138" lon="20.522078">
+        <ele>39.25</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>track</highway>
+              <surface>ground</surface>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903138" lon="20.522078">
+        <ele>39.25</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>track</highway>
+              <surface>ground</surface>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903189" lon="20.522681">
+        <ele>38.5</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>track</highway>
+              <surface>ground</surface>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903295" lon="20.523174">
+        <ele>38</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>track</highway>
+              <surface>ground</surface>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.90337" lon="20.523443">
+        <ele>37.75</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>track</highway>
+              <surface>ground</surface>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903419" lon="20.523563">
+        <ele>37.25</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>track</highway>
+              <surface>ground</surface>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903419" lon="20.523563">
+        <ele>54.5</ele>
+      </trkpt>
+      <trkpt lat="63.903590873808696" lon="20.52400227057558">
+        <ele>54.5</ele>
+      </trkpt>
+      <trkpt lat="63.90377155468482" lon="20.524262744734898">
+        <ele>54.5</ele>
+      </trkpt>
+      <trkpt lat="63.90377155468482" lon="20.524262744734898">
+        <ele>54.5</ele>
+      </trkpt>
+      <trkpt lat="63.90377155468482" lon="20.524262744734898">
+        <ele>54.5</ele>
+      </trkpt>
+      <trkpt lat="63.90355121248987" lon="20.52451319897412">
+        <ele>54.5</ele>
+      </trkpt>
+      <trkpt lat="63.90355121248987" lon="20.52451319897412">
+        <ele>54.5</ele>
+      </trkpt>
+      <trkpt lat="63.90342782121678" lon="20.524683508300285">
+        <ele>54.5</ele>
+      </trkpt>
+      <trkpt lat="63.90342782121678" lon="20.524683508300285">
+        <ele>54.5</ele>
+      </trkpt>
+      <trkpt lat="63.903273580030344" lon="20.52472858980741">
+        <ele>54.5</ele>
+      </trkpt>
+      <trkpt lat="63.90319643709729" lon="20.524669515456104">
+        <ele>54.5</ele>
+      </trkpt>
+      <trkpt lat="63.90319643709729" lon="20.524669515456104">
+        <ele>54.4</ele>
+      </trkpt>
+      <trkpt lat="63.903176" lon="20.524661">
+        <ele>54.4</ele>
+      </trkpt>
+      <trkpt lat="63.90299872765013" lon="20.52451858456895">
+        <ele>54.20081566909869</ele>
+      </trkpt>
+      <trkpt lat="63.902998" lon="20.524518">
+        <ele>54.2</ele>
+      </trkpt>
+      <trkpt lat="63.902843" lon="20.524568">
+        <ele>54</ele>
+      </trkpt>
+      <trkpt lat="63.9027176781716" lon="20.524673628457286">
+        <ele>54.17903452525876</ele>
+      </trkpt>
+      <trkpt lat="63.9027176781716" lon="20.524673628457286">
+        <ele>54.5</ele>
+      </trkpt>
+      <trkpt lat="63.902390583767954" lon="20.524901480102585">
+        <ele>52.30000000000109</ele>
+      </trkpt>
+      <trkpt lat="63.90201818822206" lon="20.525347291906456">
+        <ele>52.30000000000109</ele>
+      </trkpt>
+      <trkpt lat="63.90201818822206" lon="20.525347291906456">
+        <ele>52.30000000000109</ele>
+      </trkpt>
+      <trkpt lat="63.90201818822206" lon="20.525347291906456">
+        <ele>52.30000000000109</ele>
+      </trkpt>
+      <trkpt lat="63.90185512557113" lon="20.525743008725073">
+        <ele>52.30000000000109</ele>
+      </trkpt>
+      <trkpt lat="63.901728" lon="20.526244">
+        <ele>51.63232014402848</ele>
+      </trkpt>
+      <trkpt lat="63.901728" lon="20.526244">
+        <ele>50.8</ele>
+      </trkpt>
+      <trkpt lat="63.901739" lon="20.526237">
+        <ele>34.5</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.901782" lon="20.526447">
+        <ele>33.5</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.901841" lon="20.526469">
+        <ele>33.5</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.901962" lon="20.526345">
+        <ele>33.75</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.902068" lon="20.526185">
+        <ele>34.5</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.902144" lon="20.526088">
+        <ele>34.75</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.902169" lon="20.52597">
+        <ele>35.25</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.902203" lon="20.525932">
+        <ele>35.5</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.902521" lon="20.525932">
+        <ele>35.25</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.90262" lon="20.525873">
+        <ele>35.5</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.902754" lon="20.525696">
+        <ele>35.5</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.902762" lon="20.525686">
+        <ele>35.5</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903045" lon="20.525766">
+        <ele>34.75</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903099" lon="20.525798">
+        <ele>34.5</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903267" lon="20.526168">
+        <ele>32.75</ele>
+      </trkpt>
+      <trkpt lat="63.903267" lon="20.526168">
+        <ele>32.75</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903385" lon="20.526185">
+        <ele>32.5</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903413" lon="20.526152">
+        <ele>32.5</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903465" lon="20.525981">
+        <ele>33</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903503" lon="20.525965">
+        <ele>32.75</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903526" lon="20.526029">
+        <ele>32.5</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903604" lon="20.526185">
+        <ele>32</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903661" lon="20.526168">
+        <ele>31.75</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903802" lon="20.526217">
+        <ele>31.25</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903828" lon="20.526303">
+        <ele>31</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903897" lon="20.526244">
+        <ele>31</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.903958" lon="20.526083">
+        <ele>31.25</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.904041" lon="20.525959">
+        <ele>31.25</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.904175" lon="20.525847">
+        <ele>31</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.904286" lon="20.525873">
+        <ele>31</ele>
+        <extensions>
+          <gpxtpx:TrackPointExtension>
+            <gpxtpx:Extensions>
+              <highway>path</highway>
+            </gpxtpx:Extensions>
+          </gpxtpx:TrackPointExtension>
+        </extensions>
+      </trkpt>
+      <trkpt lat="63.904327" lon="20.525897">
+        <ele>31.25</ele>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>

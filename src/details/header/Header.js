@@ -30,10 +30,6 @@ export default function Header() {
 
   return <StyledContainer>
     <StyledItem>
-      <i className="fa fa-clock-o"/>
-      {secondsToHm(totalTime)}
-    </StyledItem>
-    <StyledItem>
       <i className="fa fa-arrows-h"/>
       {Math.round(totalDistance)}km
     </StyledItem>

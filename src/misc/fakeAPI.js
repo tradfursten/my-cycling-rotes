@@ -2,24 +2,24 @@ export function getRoutes() {
   return new Promise(resolve => {
     resolve([
       {
-        id: 2,
-        name: 'Kreischa - Borthen - Kreischa'
+        id: "till_navet",
+        name: "Till navet"
       },
       {
-        id: 1,
-        name: 'Kreischa - Malter - Kreischa'
+        id: "nyaste",
+        name: "Nyaste slingan"
       },
       {
-        id: 3,
-        name: 'Hrensko to Bad Schandau'
+        id: "aslundan",
+        name: "Åslundan"
       },
       {
-        id: 4,
-        name: 'Wesenstein'
+        id: "brandt",
+        name: "Brandtbacken"
       },
       {
-        id: 5,
-        name: 'Müglitztal'
+        id: "flowet",
+        name: "Flowet"
       },
     ]);
   });
@@ -35,7 +35,7 @@ export async function getRoute(id) {
 
     // await timeout(2000);
 
-    return await fetch(`/routes/${id}.xml`)
+    return await fetch(`/saevarkartor/routes/${id}.gpx`)
       .then(response => response.text());
   } catch (e) {
 

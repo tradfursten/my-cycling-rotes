@@ -11,6 +11,9 @@ export const Placeholder = styled.div`
 
 export const Container = styled.div`
   flex: 0 0 280px;
+  @media (max-widht: 450px) {
+    display: none;
+  }
 `;
 
 export const Route = styled.div`
